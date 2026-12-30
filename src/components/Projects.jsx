@@ -23,7 +23,7 @@ const projects = [
     technologies: ["React", "JavaScript", "CSS"],
     github: "https://github.com/sys-void",
     demo: "#",
-    status: "In Progress",
+    status: "Completed",
   },
   {
     number: "03",
