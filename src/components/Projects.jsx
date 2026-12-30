@@ -11,7 +11,7 @@ const projects = [
       "It's a Notepad like similar project made with python and its library Tkinter with simple GUI.",
     technologies: ["Python"],
     github: "https://github.com/sys-void/Python-Notepad.git",
-    demo: "#",
+    demo: "https://github.com/sys-void/Python-Notepad.git",
     status: "Completed",
   },
   {
