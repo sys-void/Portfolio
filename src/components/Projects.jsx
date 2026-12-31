@@ -21,7 +21,7 @@ const projects = [
     description:
       "A personal portfolio website designed to showcase my projects, technical skills and journey as an aspiring software developer.",
     technologies: ["React", "JavaScript", "CSS"],
-    github: "https://github.com/sys-void",
+    github: "https://github.com/sys-void/Portfolio.git",
     demo: "#",
     status: "Completed",
   },
