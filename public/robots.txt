@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://prasannachapagain.pages.dev/sitemap.xml
