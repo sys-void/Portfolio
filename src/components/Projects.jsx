@@ -22,11 +22,24 @@ const projects = [
       "A personal portfolio website designed to showcase my projects, technical skills and journey as an aspiring software developer.",
     technologies: ["React", "JavaScript", "CSS"],
     github: "https://github.com/sys-void/Portfolio.git",
-    demo: "#",
+    demo: "https://github.com/sys-void/Portfolio.git",
     status: "Completed",
   },
+
   {
     number: "03",
+    title: "Project Track",
+    category: "Frontend, Backend and Database",
+    description:
+      "An academic project management platform built with Django and MariaDB for managing student projects, submissions, progress tracking, feedback, and evaluations.",
+    technologies: ["Python-Django, MariaDb, DBeaver, Argon2"],
+    github: "https://github.com/sys-void/Project-Track.git",
+    demo: "https://github.com/sys-void/Project-Track.git",
+    status: "Completed",
+  },
+
+  {
+    number: "04",
     title: "Future Projects",
     category: "EXPLORING NEW IDEAS",
     description:
